@@ -1,0 +1,26 @@
+{
+  "project": "AI Trading Lab",
+  "strategy_version": "v0.2",
+  "paper_mode": true,
+  "external_order_execution_enabled": false,
+  "ninjatrader_connected": false,
+  "tradingview_visual_assistance": "supervised",
+  "instruments": [
+    "MES"
+  ],
+  "capital_virtual_usd": 10000,
+  "max_trade_risk_pct": 0.25,
+  "max_daily_loss_pct": 1,
+  "max_trades_per_session": 3,
+  "max_open_positions": 1,
+  "min_net_reward_risk": 1.5,
+  "signal_timeframe_minutes": 1,
+  "context_timeframes_minutes": [
+    30,
+    15,
+    5
+  ],
+  "price_feed_required": true,
+  "stale_data_action": "NO_OPERAR",
+  "timezone_market": "America/New_York"
+}

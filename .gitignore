@@ -1,0 +1,26 @@
+# secretos y credenciales
+.env
+.env.*
+!.env.example
+*credentials*
+*secrets*
+*.key
+*.pem
+
+# datos y artefactos pesados o privados
+data/
+logs/
+screenshots/
+snapshots/
+*.db
+*.sqlite
+*.parquet
+
+# .NET / Angular
+**/bin/
+**/obj/
+node_modules/
+dist/
+coverage/
+.vscode/
+.idea/

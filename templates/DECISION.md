@@ -1,0 +1,21 @@
+# Registro de decisión — <ID>
+
+- **Fecha/hora UTC:** <ISO8601>
+- **Instrumento/contrato:** <MES/MNQ, vencimiento>
+- **Versión estrategia:** v0.2
+- **Estado:** SIN_SETUP | DESCARTADA | CANDIDATA_PAPER
+- **Feed / retraso / timestamp último dato:** <fuente, estado, hora>
+- **Contexto 30m/15m/5m:** <tendencia, zonas y límites numéricos>
+- **Señal 1m:** <vela cerrada, ruptura, último swing confirmado>
+- **Noticias verificadas:** <URL/fuente/hora, o no disponible>
+- **Entrada / stop / objetivo:** <valores o no aplica>
+- **Cantidad / comisiones / deslizamiento:** <valores o no aplica>
+- **Riesgo presupuestado / pérdida diaria restante:** <cálculo>
+- **R:R neto:** <cálculo o no aplica>
+- **Reglas verificadas:** <IDs y aprobado/rechazado>
+- **Motivos de descarte:** <códigos>
+- **Justificación verificable:** <resumen basado en datos, no razonamiento interno>
+- **Alternativa considerada:** <sin operación / variante>
+- **Evidencias:** <captura/CSV/referencia>
+- **Resultado paper posterior:** <pendiente / PnL neto / MAE / MFE>
+- **Notas posteriores:** <sin alterar los datos originales>
